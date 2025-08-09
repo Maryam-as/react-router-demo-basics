@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-router-demo-basics/static/css/main.64d370db.css",
+    "main.js": "/react-router-demo-basics/static/js/main.ba5375b7.js",
+    "index.html": "/react-router-demo-basics/index.html",
+    "main.64d370db.css.map": "/react-router-demo-basics/static/css/main.64d370db.css.map",
+    "main.ba5375b7.js.map": "/react-router-demo-basics/static/js/main.ba5375b7.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.64d370db.css",
+    "static/js/main.ba5375b7.js"
+  ]
+}
