@@ -13,7 +13,11 @@ function ProductsPage() {
       <ul>
         {PRODUCTS.map((product) => (
           <li key={product.id}>
-            <Link to={product.id}>{product.title}</Link>
+            {/* Use `relative="path"` to make the link relative to the current URL path instead of the root
+             */}
+            <Link to={product.id} relative="path">
+              {product.title}
+            </Link>
           </li>
         ))}
       </ul>
