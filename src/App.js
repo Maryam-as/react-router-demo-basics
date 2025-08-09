@@ -11,7 +11,9 @@ const router = createBrowserRouter([
     element: <RootLayout />,
     errorElement: <ErrorPage />,
     children: [
-      { path: "", element: <HomePage /> },
+      // `index: true` designates this route as the default child route for its parent,
+      // meaning it will render when the parent path ("/") is matched exactly.
+      { index: true, element: <HomePage /> },
       { path: "products", element: <ProductsPage /> },
       // Dynamic path parameter (:productId) allows matching and capturing product IDs from the URL
       { path: "products/:productId", element: <ProductDetailPage /> },
